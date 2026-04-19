@@ -1,2 +1,2 @@
-# Voz_GPT_Utilizando_Whisper
+# Voz com o GPT Utilizando o Whisper
 
